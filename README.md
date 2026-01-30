@@ -32,3 +32,18 @@ Projetos que exigem integrações complexas com CMSs obscuros, bibliotecas UI mu
 O Qwik é um framework recente, embora tenha suporte ao React (por qwikify), sua comunidade é menor do que React, Vue ou Angular, resultando em menos componentes prontos e suporte comunitário.
 
 De forma resumida, o Qwikhi não é recomendado principalmente para aplicações que passam a maior parte do tempo rodando no cliente e que precisam carregar muito JS de qualquer forma. Incluindo dashboards, como citado no exemplo, sistemas internos, ferramentas de edição ou qualquer app que o usuário permanece logado por um longo período.
+
+## Instalação
+# Passo 1. Verificar versão do nodeJS sendo permitido da 18.17 ou superior
+# Passo 2. Utilizar a sua IDE de preferência (os devs do Qwik recomendam o VSCode)
+# Passo 3. Para criar o projeto, você deverá escrever o seguinte comando no terminal da sua IDE (será utilizado o VSCode como exemplo)
+“npm create qwik@latest”
+# Passo 4. O comando vai abrir um assistente interativo (como o da imagem que você mandou). Siga esta ordem para não errar:
+Project Name: Digite o nome da pasta do seu projeto (ex: projeto-teste).
+Select a starter: Escolha Empty App (Qwik City + Qwik). É a melhor opção para criar sites e aplicações web completas.
+Install dependencies? Escolha Yes. Isso vai baixar todos os pacotes necessários.
+Initialize a new git repository? Escolha Yes se quiser usar Git, ou No se for apenas um teste rápido.
+# Passo 5. Entrar na pasta onde você criou o projeto “cd projeto-teste”
+# Passo 6. Para acessar o código que você escreveu (como no liveserver) será necessário utilizar o seguinte comando no terminal (já estando dentro da pasta)
+“npm run dev”
+
